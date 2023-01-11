@@ -6,5 +6,11 @@
 - 🧩 [Function]()
 - ❓ [Requirement]
 
-## 
+## Role & Rule
+- 👥 [Role]()
+- 👩‍⚖️ [Rule]()
 
+## Tech
+- 🗄 [DB Schema]
+- 📋 [API DOC]
+- 
