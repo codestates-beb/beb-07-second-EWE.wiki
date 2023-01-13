@@ -12,7 +12,7 @@
 
 > https://d3t5y0jgzx6lw2.cloudfront.net/
 
-# 참여 인원
+## 참여 인원
 - 윤수빈
 - 강두훈 https://github.com/Duhoon
 - 김현태
