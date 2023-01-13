@@ -1,7 +1,6 @@
 **[API DOC]**
 
 # 1. USER
-***
 
 ### GET [http://20.214.190.113:5050/users](http://20.214.190.113:5050/users/1)/:userId
 * userId를 통해 특정 단일 유저 정보를 조회한다.
@@ -110,6 +109,7 @@
 
 ![스크린샷 2023-01-11 오후 10 06 18](https://user-images.githubusercontent.com/113375908/212211703-5083b1fa-1c76-4df2-ab6a-25440b2de73e.png)
 
+***
 ***
 
 # 2. POST
@@ -226,6 +226,7 @@
 
 ![스크린샷 2023-01-12 오전 2 49 44](https://user-images.githubusercontent.com/113375908/212214263-c38897d6-f93f-4eb7-ac84-7bd908d2cb9d.png)
 
+***
 ***
 
 # 3. NFT
