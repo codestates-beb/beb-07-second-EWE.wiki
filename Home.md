@@ -8,6 +8,10 @@
 
 또한 모은 토큰을 가지고 쿠폰을 구매하여 이용 가능합니다.
 
+프로젝트 배포는 다음의 URL에서 확인할 수 있습니다.
+
+> https://d3t5y0jgzx6lw2.cloudfront.net/
+
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-second-EWE/wiki)
 
