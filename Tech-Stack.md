@@ -6,7 +6,7 @@
 ## 블록체인
 Truffle, Ganache
 ## 클라우드
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) AWS EC2, AWS Container, AWS CloudFront, AWS S3, AWS VM
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) AWS EC2, AWS Container, AWS CloudFront, AWS S3, Azure VM
 ## DB
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) (8.0.31) on ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white), ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
 ## 배포
