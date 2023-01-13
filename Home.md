@@ -1,4 +1,5 @@
 **[시연 영상]**
+
 ![메인페이지 lowlowlow](https://user-images.githubusercontent.com/18072469/212230446-f6518e17-8e91-46f6-863d-de9b9b076489.gif)
 
 맛집 리뷰를 작성하는 인센티브 커뮤니티입니다. 
