@@ -211,5 +211,44 @@
 ![스크린샷 2023-01-11 오후 8 49 34](https://user-images.githubusercontent.com/113375908/212213912-b1d3722b-d5a7-4efb-b089-a7024f37ed03.png)
 * 응답예시
 
-
 ![스크린샷 2023-01-11 오후 8 50 54](https://user-images.githubusercontent.com/113375908/212213950-b616b91e-094c-4542-8e65-9db80c39376c.png)
+
+
+
+### GET [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/findposts/?search={검색어}&offset={offset}&limit={limit}
+* 게시물 검색 기능
+* search params를 통해서 검색어를 입력하여 게시물을 필터링하며, title과 content에 포함되는 단어를 search를 통해 입력할 경우 해당되는 데이터들을 출력한다.
+* 추가적으로 이때에도 offset과 limit params 를 기입할 경우 페이지네이션이 적용된 상태로 응답된다.totalNum은 limit, offset과 상관없이 검색어에 의해 필터된 모든 데이터의 수를 반환한다.
+* 입력예시(포스트맨 기준)
+
+![스크린샷 2023-01-12 오전 2 34 13](https://user-images.githubusercontent.com/113375908/212214244-481b963c-be35-43e8-ab6d-0f689ad15312.png)
+* 응답예시
+
+![스크린샷 2023-01-12 오전 2 49 44](https://user-images.githubusercontent.com/113375908/212214263-c38897d6-f93f-4eb7-ac84-7bd908d2cb9d.png)
+
+
+
+### GET [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)nfts/?offset={offset}&limit={limit}
+* 모든 nft들의 정보를 조회한다.
+* pagenation을 고려하여 offset과 limit값을 query로 받고, 둘 중 하나라도 없을 경우 전체 데이터를 응답값으로 보낸다.
+* 입력예시(포스트맨 기준)
+
+![스크린샷 2023-01-11 오후 8 58 24](https://user-images.githubusercontent.com/113375908/212214369-090d3c2a-832e-4642-8751-648719389c20.png)
+* 응답예시
+
+![스크린샷 2023-01-11 오후 3 59 27](https://user-images.githubusercontent.com/113375908/212214543-af99153e-62d9-4863-a6d8-5a84500eba13.png)
+
+
+# 3. NFT
+### GET [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)nfts/:nftId
+* nftId에 해당하는 nft 정보를 조회한다.
+
+### POST [http://20.214.190.113:5050](http://20.214.190.113:5050/users/1)/nfts
+* 새로운 nft를 민팅한다.
+* multipart formdata로 image에 이미지 파일을, 나머지 바디에 입력값을 넣는다.
+* 입력예시(포스트맨 기준)
+
+![Untitled (3)](https://user-images.githubusercontent.com/113375908/212214723-f01d7f55-241c-4d43-8504-490dd7d2c3f9.png)
+* 응답예시
+
+![Untitled (4)](https://user-images.githubusercontent.com/113375908/212214744-90125f21-0d0d-4431-a47b-2d76eb4faeb4.png)
