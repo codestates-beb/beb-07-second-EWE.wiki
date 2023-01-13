@@ -13,10 +13,10 @@
 > https://d3t5y0jgzx6lw2.cloudfront.net/
 
 ## 참여 인원
-- 윤수빈
+- 윤수빈 https://github.com/Russ481-k
 - 강두훈 https://github.com/Duhoon
-- 김현태
-- 설동헌
+- 김현태 https://github.com/hyuntae384
+- 설동헌 https://github.com/atoye1
 
 
 # Index
