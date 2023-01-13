@@ -113,3 +113,103 @@
 ***
 
 # 2. POST
+### GET [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/?offset={offset}&limit={limit}
+* 모든 post들의 정보를 조회한다.
+* pagenation을 고려하여 offset과 limit값을 query로 받고, 둘 중 하나라도 없을 경우 전체 데이터를 응답값으로 보낸다.
+* 입력예시(포스트맨 기준)
+
+![스크린샷 2023-01-11 오후 8 56 53](https://user-images.githubusercontent.com/113375908/212212934-b97c23f9-9dde-4231-9475-ecab2d65e269.png)
+* 응답예시
+
+![스크린샷 2023-01-11 오후 4 03 29](https://user-images.githubusercontent.com/113375908/212212969-27e351ed-731d-438c-b37f-05d26f8ccf6d.png)
+
+
+
+### GET [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/:postId
+* postId에 해당하는 post 정보를 조회한다.
+* 응답예시
+
+![스크린샷 2023-01-13 오전 12 04 51](https://user-images.githubusercontent.com/113375908/212213117-05195716-dabe-430c-8914-6bcf11d84de0.png)
+
+
+
+### POST [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts
+* 새로운 게시글 등록 기능
+* 입력예시
+```
+{ 
+	"user_id":"1", 
+	"title":"POST /posts test",
+	"location":"2222",
+	"store_name":"POST post test store name", 
+	"content":"POST post test content",
+	"uri":"https://cdn.pixabay.com/photo/2014/06/03/19/38/board-361516__340.jpg"
+}
+```
+* 출력예시
+```
+{
+    "posts": {
+        "id": 33,
+        "title": "POST /posts test",
+        "location": "2222",
+        "store_name": "POST post test store name",
+        "content": "POST post test content",
+        "views": 0,
+        "likes": 0,
+        "user_id": "1",
+        "updatedAt": "2023-01-07T15:11:00.648Z",
+        "createdAt": "2023-01-07T15:11:00.648Z"
+    },
+    "images": {
+        "id": 34,
+        "uri": "https://cdn.pixabay.com/photo/2014/06/03/19/38/board-361516__340.jpg",
+        "post_id": 33,
+        "updatedAt": "2023-01-07T15:11:00.740Z",
+        "createdAt": "2023-01-07T15:11:00.740Z"
+    }
+}
+```
+
+
+
+### PUT [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/:postId/likes
+* 좋아요 숫자를 1 증가시킨다.
+* PUT 요청이지만 req.body로 들어가는 파라미터는 없습니다.
+* like를 유저별로 관리하고, 어뷰징을 필터링하는 로직은 없습니다. (구현하려면 DB 테이블을 따로 만들어야됨)
+* 응답은 현재 좋아요 개수 값과 성공 메시지를 응답한다
+* API 호출 전 예시
+
+![스크린샷 2023-01-13 오전 12 05 31](https://user-images.githubusercontent.com/113375908/212213633-ebf18223-8136-4f48-b479-9a72043d078b.png)
+* 응답 예시
+
+![스크린샷 2023-01-13 오전 12 14 54](https://user-images.githubusercontent.com/113375908/212213700-74c28638-92f5-403a-a8a5-226a6b177964.png)
+* 응답 후 결과 예시
+
+![스크린샷 2023-01-13 오전 12 16 15](https://user-images.githubusercontent.com/113375908/212213719-aec53fa5-64f9-4361-9d5f-d85f19a201e9.png)
+
+
+
+### POST [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/:postId/deletepost
+* 게시물 및 해당 게시물의 이미지 삭제 기능
+* req.params로 들어오는 postId 를 통해 참조되어 있는 이미지를 먼저 삭제하고 게시물을 삭제한 후 성공 메시지를 반환한다.
+* 응답 예시
+```
+{
+	"data": null,
+	"message": "successfully deleted!"
+}
+```
+
+
+### PUT [http://20.214.190.113:5050/](http://20.214.190.113:5050/users/1)posts/:postId/updatepost
+* 게시물 내용 갱신 기능
+* 수정할 게시물의 id를 req.params로 입력하고, title, location, content, store_name 중 갱신할 값을 수정하여 body 값으로 보내면, 수정된 데이터만 수정 후 변경된 결과를 응답으로 반환한다.
+* 권한 인증 과정이 있기 때문에 req.headers.authorization 에 액세스 토큰이 보내주어야 한다.
+* 입력예시
+
+![스크린샷 2023-01-11 오후 8 49 34](https://user-images.githubusercontent.com/113375908/212213912-b1d3722b-d5a7-4efb-b089-a7024f37ed03.png)
+* 응답예시
+
+
+![스크린샷 2023-01-11 오후 8 50 54](https://user-images.githubusercontent.com/113375908/212213950-b616b91e-094c-4542-8e65-9db80c39376c.png)
