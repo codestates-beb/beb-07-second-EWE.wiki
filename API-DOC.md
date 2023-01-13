@@ -87,3 +87,29 @@
 
 ![Untitled (1)](https://user-images.githubusercontent.com/113375908/212211357-7021d8b5-8431-4021-b624-e2d48c96c1d1.png)
 * 받은 accessToken을 헤더의 ‘Authorization’에 삽입해서 요청하면 서버는 토큰을 파싱해서 인증해준다.
+
+
+
+### GET http://20.214.190.113:5050/users/newAccessToken
+* 쿠키에 저장된 refreshToken이 있으면 새로운 accessToken을 발행해준다.
+* 응답예시
+
+![Untitled (2)](https://user-images.githubusercontent.com/113375908/212211577-b6aede91-bfca-4706-8bb6-76fac14e4a2e.png)
+
+
+
+### PUT http://20.214.190.113:5050/users/:userId/updateuser
+* 유저 정보 수정. 비밀번호와 닉네임만 변경 가능.
+* 유저 id 값을 req.params 로 넣고, req.body에 password 와 nickname 입력.  
+* 네이버 로그인의 경우 닉네임 변경만 가능하며, 로컬 로그인의 경우 비밀번호와 닉네임 모두 혹은 둘 중 하나만 변경도 가능하다.
+* 권한 인증 과정이 있기 때문에 req.headers.authorization 에 액세스 토큰이 보내주어야 한다.
+* 입력예시(포스트맨 기준)
+
+![스크린샷 2023-01-11 오후 10 05 54](https://user-images.githubusercontent.com/113375908/212211677-d395cc29-d6b5-40b0-972c-9413ba88bba3.png)
+* 응답예시
+
+![스크린샷 2023-01-11 오후 10 06 18](https://user-images.githubusercontent.com/113375908/212211703-5083b1fa-1c76-4df2-ab6a-25440b2de73e.png)
+
+***
+
+# 2. POST
