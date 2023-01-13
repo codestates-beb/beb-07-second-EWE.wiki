@@ -12,6 +12,13 @@
 
 > https://d3t5y0jgzx6lw2.cloudfront.net/
 
+# 참여 인원
+- 윤수빈
+- 강두훈
+- 김현태
+- 설동헌
+
+
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-second-EWE/wiki)
 
