@@ -35,4 +35,4 @@
 - ⭐️ [Tech Stack](https://github.com/codestates-beb/beb-07-second-EWE/wiki/Tech-Stack)
 
 ## Demo
-- 📱 [Go Demo](https://github.com/codestates-beb/beb-07-second-EWE/wiki/Tech-Stack)
+- 📱 [Go Demo](https://github.com/codestates-beb/beb-07-second-EWE/wiki/Go-Demo)
