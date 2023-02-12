@@ -14,9 +14,9 @@
 
 ## 참여 인원
 - 윤수빈 https://github.com/Russ481-k
-- 백준석
+- 강두훈
 - 김현태 https://github.com/hyuntae384
-- 박도형 
+- 설동헌 
 
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-second-EWE/wiki)
