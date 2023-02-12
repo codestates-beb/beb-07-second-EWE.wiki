@@ -16,7 +16,7 @@
 - 윤수빈 https://github.com/Russ481-k
 - 강두훈
 - 김현태 https://github.com/hyuntae384
-- 설동헌 
+- 설동헌 https://github.com/atoye1
 
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-second-EWE/wiki)
